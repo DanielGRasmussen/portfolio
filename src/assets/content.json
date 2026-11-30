@@ -10,6 +10,62 @@
 	"projects": {
 		"items": [
 			{
+				"id": "ppmh-website",
+				"title": "Pioneer Peak Mental Health",
+				"projectType": "Web Dev",
+				"featured": true,
+				"images": [
+					"assets/images/showcase/PPMH Website 1.webp",
+					"assets/images/showcase/PPMH Website 2.webp",
+					"assets/images/showcase/PPMH Website 3.webp"
+				],
+				"technologies": [
+					{
+						"name": "HTML",
+						"icon": "assets/images/logos/html.svg"
+					},
+					{
+						"name": "CSS",
+						"icon": "assets/images/logos/css.svg"
+					},
+					{
+						"name": "JavaScript",
+						"icon": "assets/images/logos/javascript.svg"
+					},
+					{
+						"name": "GitHub",
+						"icon": "assets/images/logos/github.svg"
+					}
+				],
+				"descriptions": [
+					{
+						"name": "Overview",
+						"content": [
+							"A full redesign and rebuild of the website for Pioneer Peak Mental Health, the private practice where I work as office manager. The previous site was a 2021 static build on shared hosting. The new one is a fast, accessible static site covering the practice's therapy services, downloadable client forms, and contact details. I also moved the domain, DNS, and hosting to Cloudflare, with automatic deploys from GitHub."
+						]
+					},
+					{
+						"name": "What I Did Right",
+						"content": [
+							"I designed around what the practice's clients actually need. New clients can reach all nine intake and consent forms in a couple of clicks, and the site works well on a phone, including a mobile menu. I treated accessibility as a requirement from the start: a highly legible typeface for headings, strong color contrast, semantic HTML, and visible focus states. Because this is a mental health practice, I also kept privacy in mind. The fonts are self-hosted so visitors make no third-party requests, and a strict content security policy limits what the pages can load. The client picked her favorite parts from three design directions, and I merged them into the final design."
+						]
+					},
+					{
+						"name": "What I Did Wrong",
+						"content": [
+							"My first drafts used generic design choices: a decorative serif typeface, oversized page banners that held very little, and taglines that I wrote too quickly. The client's feedback made it clear they didn't fit the practice, and I had to redo them in plainer language. I also started out loading fonts from a third-party service before deciding that was a poor fit for a privacy-sensitive site. I should have settled that question before building the first version."
+						]
+					},
+					{
+						"name": "What I Learned",
+						"content": [
+							"A small client site is mostly about decisions rather than code: showing options early, listening to which parts someone actually likes, and writing for the people who will read it. I also learned a lot about the infrastructure around a website, including domain transfers, DNS records, email authentication, redirects, and static hosting on Cloudflare, and how much search and sharing metadata (structured data, sitemaps, canonical URLs) matters even for a site with only a handful of pages."
+						]
+					}
+				],
+				"link": "https://pioneerpeakmentalhealth.com"
+			},
+			{
 				"id": "deadline-dynamo-sp",
 				"title": "Deadline Dynamo (Senior Project)",
 				"projectType": "Web Dev",
@@ -107,7 +163,7 @@
 				"id": "x4-blueprint-builder",
 				"title": "X4 Blueprint Builder",
 				"projectType": "Web Dev",
-				"featured": true,
+				"featured": false,
 				"images": [
 					"assets/images/showcase/X4 Blueprint Builder 1.webp",
 					"assets/images/showcase/X4 Blueprint Builder 2.webp",
@@ -247,7 +303,7 @@
 						"content": [ "This project helped make me better at the design phase, specifically in making consistent sizing and layout guidelines from the outset. The experience helped show me the value of content presentation, balancing between a quick showcase and detailed information. I learned more about the decision-making process of web design, and that I should adapt my ideas to work with the common ideas." ]
 					}
 				],
-				"link": "https://danielgrasmussen.github.io/portfolio/"
+				"link": "https://danielgrasmussen.com/"
 			},
 			{
 				"id": "business-card",
@@ -502,7 +558,7 @@
 			{
 				"text": "LinkedIn",
 				"icon": "assets/images/logos/linkedin.svg",
-				"link": "https://www.linkedin.com/in/daniel-rasmussen-3a7b87218/"
+				"link": "https://www.linkedin.com/in/danielrasmussen42/"
 			},
 			{
 				"text": "GitHub",
@@ -512,7 +568,7 @@
 			{
 				"text": "Resume",
 				"icon": "assets/images/symbols/resume.svg",
-				"link": "https://docs.google.com/document/d/1qkK0cz-x5w44Z_t_0smG5c8Cz_pw2QgAbaclgERY-2w"
+				"link": "assets/resume/Daniel_Rasmussen_Resume.pdf"
 			}
 		],
 		"content": [

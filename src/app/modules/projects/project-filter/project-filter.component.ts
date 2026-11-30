@@ -12,7 +12,6 @@ import {
 import { NgStyle } from "@angular/common";
 import { TechnologiesItem } from "../../../models/content.interfaces";
 import { Subscription } from "rxjs";
-import { TitleService } from "../../../title.service";
 import { LayoutService } from "../../../layout.service";
 
 @Component({
@@ -22,7 +21,6 @@ import { LayoutService } from "../../../layout.service";
 	styleUrl: "./project-filter.component.scss",
 })
 export class ProjectFilterComponent implements OnInit, AfterViewInit, OnDestroy {
-	private TitleService = inject(TitleService);
 	private LayoutService = inject(LayoutService);
 	private cdr = inject(ChangeDetectorRef);
 
@@ -44,8 +42,6 @@ export class ProjectFilterComponent implements OnInit, AfterViewInit, OnDestroy 
 	selectedTechnologies: TechnologiesItem[] = [];
 
 	ngOnInit(): void {
-		this.TitleService.setTitle("Projects");
-
 		this.headerVisibleSubscription = this.LayoutService.isHeaderVisible$.subscribe(
 			isVisible => {
 				this.headerVisible = isVisible;

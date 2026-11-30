@@ -44,6 +44,16 @@ export class ProjectViewComponent implements OnInit {
 	}
 
 	ngOnInit(): void {
-		this.TitleService.setTitle("Projects - " + this.project.title);
+		this.TitleService.setPage({
+			title: `${this.project.title} | Projects | Daniel Rasmussen`,
+			description: this.summary(this.project.descriptions[0]?.content[0] ?? ""),
+			path: `/projects/${this.project.id}`,
+			image: this.project.images[0],
+		});
+	}
+
+	private summary(text: string, max: number = 155): string {
+		if (text.length <= max) return text;
+		return text.slice(0, text.lastIndexOf(" ", max)).replace(/[,;:.\s]+$/, "") + "\u2026";
 	}
 }

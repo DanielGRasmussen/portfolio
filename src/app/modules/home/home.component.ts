@@ -45,7 +45,12 @@ export class HomeComponent implements OnInit, AfterViewInit {
 	}
 
 	ngOnInit(): void {
-		this.TitleService.setTitle("Home");
+		this.TitleService.setPage({
+			title: "Daniel Rasmussen | Software Engineer and Full-Stack Web Developer",
+			description:
+				"Portfolio of Daniel Rasmussen, a software engineering graduate (BYU-Idaho, 3.9 GPA) building full-stack web apps with Angular, React and Node.js. See my projects, education and contact details.",
+			path: "/home",
+		});
 	}
 
 	ngAfterViewInit(): void {

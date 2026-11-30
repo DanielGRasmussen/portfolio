@@ -5,6 +5,7 @@ import { RouterLink } from "@angular/router";
 import { FormsModule } from "@angular/forms";
 import { ProjectInfoComponent } from "./project-info/project-info.component";
 import { ProjectFilterComponent } from "./project-filter/project-filter.component";
+import { TitleService } from "../../title.service";
 
 @Component({
 	selector: "app-projects",
@@ -14,6 +15,7 @@ import { ProjectFilterComponent } from "./project-filter/project-filter.componen
 })
 export class ProjectsComponent implements OnInit {
 	private ContentService = inject(ContentService);
+	private TitleService = inject(TitleService);
 
 	content: ProjectsContent;
 	sidebar: boolean = false; // If we should use a sidebar (<1024px)
@@ -43,6 +45,12 @@ export class ProjectsComponent implements OnInit {
 	}
 
 	ngOnInit(): void {
+		this.TitleService.setPage({
+			title: "Projects | Daniel Rasmussen",
+			description:
+				"Web development and design projects by Daniel Rasmussen, including a client website, a Chrome extension, React and MERN stack apps, and typography and poster design.",
+			path: "/projects",
+		});
 		this.sidebar = window.innerWidth >= 1024;
 	}
 
