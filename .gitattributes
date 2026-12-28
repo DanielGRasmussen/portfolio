@@ -1,0 +1,4 @@
+# PDFs contain no NUL bytes, so git's text heuristic treats them as text;
+# with core.autocrlf=true on this machine a line-ending conversion would
+# inject CR bytes into the binary streams and corrupt them. Keep them binary.
+*.pdf binary
