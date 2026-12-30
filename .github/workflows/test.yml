@@ -10,6 +10,13 @@ on:
     branches:
       - dev
 
+# One run per branch/PR at a time: a newer push (or PR update) cancels the
+# superseded run instead of both burning minutes. Test-only workflow - no
+# release artifact is at stake, so cancelling in progress is safe.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     runs-on: ubuntu-latest
